@@ -1,0 +1,5 @@
+[build]
+  command = "bun run build"
+  # On Netlify, Nitro auto-detects the platform: static assets are emitted to
+  # `dist/` and the SSR server function to `.netlify/functions-internal/`.
+  publish = "dist"
